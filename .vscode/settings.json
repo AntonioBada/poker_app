@@ -1,0 +1,12 @@
+{
+  // Point VS Code to the project's venv Python executable
+  "python.defaultInterpreterPath": "D:/Websites/Poker/venv/Scripts/python.exe",
+  // Ensure the terminal activates the environment when running Python
+  "python.terminal.activateEnvironment": true,
+  // Pylance for best Python language features (optional)
+  "python.languageServer": "Pylance",
+  // Help the analyzer find project modules
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}"
+  ]
+}
